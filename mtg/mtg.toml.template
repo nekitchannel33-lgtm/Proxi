@@ -1,0 +1,11 @@
+secret = "${MTG_SECRET}"
+bind-to = "0.0.0.0:3128"
+prefer-ip = "prefer-ipv4"
+auto-update = true
+
+[network]
+dns = "https://1.1.1.1"
+
+[defense.anti-replay]
+enabled = true
+max-size = "1mib"

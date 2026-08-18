@@ -1,0 +1,9 @@
+.env
+mtg/mtg.toml
+xray/server.json
+clients/generated/
+data/
+__pycache__/
+*.py[cod]
+*.bak
+.DS_Store
