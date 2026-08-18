@@ -1,0 +1,7 @@
+.env
+mtg/mtg.toml
+xray/server.json
+clients/generated/
+data/
+*.bak
+.DS_Store
