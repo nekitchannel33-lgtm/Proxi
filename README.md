@@ -2,6 +2,7 @@
 
 Личный прокси для **Telegram** и **YouTube** с VPS в Нидерландах.
 
+- Только **ваш ПК и Android-телефон**.
 - Telegram идёт **только внутри приложения** через MTProto (FakeTLS).
 - YouTube — отдельным клиентом (v2rayNG / v2rayN), остальной трафик не трогаем.
 - Панель управления не нужна.
@@ -10,18 +11,20 @@
 
 ## Что купить
 
-Нужен один дешёвый VPS:
+Самый бюджетный рабочий вариант: **VDSina Amsterdam**, тариф **1 core / 1 GB / 10 GB / $2.10 в месяц**.
+
+Пошаговая покупка: [docs/buy-nl-vps.md](docs/buy-nl-vps.md)
 
 | Параметр | Значение |
 | --- | --- |
+| Провайдер | [VDSina](https://www.vdsina.com/ru/pricing/standard) |
 | Страна | **Нидерланды / Amsterdam** (не РФ и не РБ) |
-| ОС | Ubuntu 24.04 |
-| Ресурсы | 1 vCPU, 1 GB RAM, 10+ GB SSD |
+| ОС | Ubuntu 24.04, без панелей |
+| Ресурсы | 1 vCPU, 1 GB RAM, 10 GB |
+| Трафик | 1 TB / месяц |
 | Сеть | **публичный IPv4** обязателен |
 
-Оплата из РФ обычно проще у [Timeweb Cloud](https://timeweb.cloud), [VDSina](https://vdsina.com), [Aeza](https://aeza.net), [PQ.Hosting](https://pq.hosting) — локация Amsterdam / Netherlands.
-
-Если есть иностранная карта: DigitalOcean AMS3 или Vultr Amsterdam.
+Запасной вариант: [Timeweb Cloud NL-15](https://timeweb.cloud/services/vds-vps?location=nl) (~639 ₽/мес).
 
 После оплаты пришлите в чат **IPv4**. Пароль root в чат лучше не писать.
 
@@ -31,7 +34,7 @@
 
 ```bash
 apt-get update && apt-get install -y git
-git clone https://github.com/nekitchannel33-lgtm/Proxi.git
+git clone -b cursor/nl-mtproto-youtube-proxy-5f1b https://github.com/nekitchannel33-lgtm/Proxi.git
 cd Proxi
 sudo bash scripts/install.sh
 ```
